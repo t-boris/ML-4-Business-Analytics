@@ -2,6 +2,8 @@
 
 An interactive educational web application for learning Machine Learning concepts through hands-on visualizations and real-world business analogies.
 
+**[Live Demo](https://ml-4-business-analytics.web.app)**
+
 ## Overview
 
 This project provides a comprehensive, module-based learning environment that teaches fundamental ML concepts to business professionals and students. Each module combines theory with interactive demonstrations, making abstract concepts tangible through visual feedback and real-time parameter manipulation.
