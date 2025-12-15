@@ -234,6 +234,35 @@ Full TypeScript coverage with domain-specific types:
 - Add JSDoc comments for complex functions
 - Keep demos self-contained with clear educational value
 
+## Deployment
+
+This project is configured for Firebase Hosting with automatic CI/CD via GitHub Actions.
+
+### Manual Deployment
+
+```bash
+# Build and deploy to production
+npm run deploy
+
+# Deploy to preview channel
+npm run deploy:preview
+```
+
+### Automatic Deployment (CI/CD)
+
+The GitHub Actions workflow automatically:
+- **On push to `main`**: Deploys to production
+- **On pull request**: Creates a preview deployment
+
+### Setup Firebase Project
+
+1. Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
+2. Update `.firebaserc` with your project ID
+3. For CI/CD, add `FIREBASE_SERVICE_ACCOUNT` secret to GitHub:
+   - Go to Firebase Console > Project Settings > Service Accounts
+   - Generate new private key
+   - Add the JSON content as a GitHub repository secret
+
 ## License
 
 MIT License - See LICENSE file for details
